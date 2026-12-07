@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inscrições | São Paulo Run</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <h1>SÃO PAULO RUN</h1>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="inscricoes.html">Inscrições</a>
+            <a href="cidade.html">A Cidade</a>
+            <a href="maratonas.html">Próximas Maratonas</a>
+            <a href="termo.html">Termo de Responsabilidade</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section id="formulario-inscricao">
+
+            <h2>FAÇA SUA INSCRIÇÃO</h2>
+
+            <p>Preencha seus dados para participar da São Paulo Run.</p>
+
+            <form id="form-inscricao">
+
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="endereco">Endereço:</label>
+                <input type="text" id="endereco" name="endereco" required>
+
+                <label for="afiliacao">Afiliação:</label>
+                <input type="text" id="afiliacao" name="afiliacao" required>
+
+                <label for="nascimento">Data de nascimento:</label>
+                <input type="date" id="nascimento" name="nascimento" required>
+
+                <label for="peso">Peso (kg):</label>
+                <input type="number" id="peso" name="peso" step="0.1" min="1" required>
+
+                <label for="altura">Altura (metros):</label>
+                <input type="number" id="altura" name="altura" step="0.01" min="0.1" required>
+
+                <button type="submit">CALCULAR IMC E INSCREVER-SE</button>
+
+            </form>
+
+            <div id="resultado-imc"></div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>© 2026 São Paulo Run. Todos os direitos reservados.</p>
+
+        <p>Projeto acadêmico - Introdução ao Desenvolvimento Web</p>
+
+    </footer>
+
+</body>
+
+</html>

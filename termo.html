@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Termo de Responsabilidade | São Paulo Run</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <h1>SÃO PAULO RUN</h1>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="inscricoes.html">Inscrições</a>
+            <a href="cidade.html">A Cidade</a>
+            <a href="maratonas.html">Próximas Maratonas</a>
+            <a href="termo.html">Termo de Responsabilidade</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section id="apresentacao-termo">
+
+            <h2>TERMO DE RESPONSABILIDADE</h2>
+
+            <p>
+                Leia atentamente o documento antes de confirmar
+                sua participação na São Paulo Run.
+            </p>
+
+        </section>
+
+        <!-- DOCUMENTO PDF -->
+        <section id="documento-termo">
+
+            <h2>LEITURA DO DOCUMENTO</h2>
+
+            <iframe
+                src="documentos/termo-responsabilidade.pdf"
+                title="Termo de Responsabilidade da São Paulo Run">
+            </iframe>
+
+        </section>
+
+        <!-- ACEITAÇÃO DO TERMO -->
+        <section id="aceitacao-termo">
+
+            <h2>CONFIRMAÇÃO DE LEITURA</h2>
+
+            <p>
+                Após realizar a leitura do documento,
+                confirme sua aceitação abaixo.
+            </p>
+
+            <form id="form-termo">
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="aceite"
+                        name="aceite"
+                        required>
+                    Declaro que li e aceito o Termo de Responsabilidade.
+                </label>
+
+                <button type="submit">
+                    CONFIRMAR ACEITAÇÃO
+                </button>
+
+            </form>
+
+            <div id="resultado-termo"></div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>© 2026 São Paulo Run. Todos os direitos reservados.</p>
+
+        <p>Projeto acadêmico - Introdução ao Desenvolvimento Web</p>
+
+    </footer>
+
+</body>
+
+</html>

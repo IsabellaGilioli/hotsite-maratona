@@ -1,0 +1,1358 @@
+
+/* =====================================================
+   SAO PAULO RUN
+   ESPORTIVO PREMIUM
+   AZUL-MARINHO + LARANJA
+   ===================================================== */
+
+
+/* 1. IDENTIDADE VISUAL */
+
+:root {
+    --azul: #101F30;
+    --azul-claro: #1B344B;
+    --azul-medio: #29465E;
+
+    --laranja: #FF642D;
+    --laranja-claro: #FF875C;
+    --laranja-fundo: #FFF0E9;
+
+    --creme: #F5F3EF;
+    --branco: #FFFFFF;
+
+    --texto: #263746;
+    --texto-suave: #77818B;
+
+    --borda: #E8E6E1;
+
+    --sombra: 0 12px 35px rgba(16, 31, 48, 0.08);
+    --sombra-laranja: 0 10px 28px rgba(255, 100, 45, 0.20);
+    --sombra-forte: 0 18px 45px rgba(16, 31, 48, 0.15);
+
+    --raio: 16px;
+}
+
+
+/* 2. CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--creme);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* 3. CABEÇALHO */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    padding: 22px 7%;
+
+    background-color: var(--azul);
+    color: var(--branco);
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    position: relative;
+    z-index: 10;
+}
+
+header h1 {
+    color: var(--branco);
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+nav a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--laranja);
+}
+
+
+/* 4. DETALHE PADRÃO DOS TÍTULOS */
+
+#banner h2::after,
+#formulario-inscricao h2::after,
+#apresentacao-cidade h2::after,
+#apresentacao-maratonas h2::after,
+#apresentacao-termo h2::after,
+#apresentacao-faq h2::after {
+
+    content: "";
+
+    display: block;
+
+    width: 75px;
+    height: 5px;
+
+    background-color: var(--laranja);
+
+    border-radius: 20px;
+
+    margin: 25px auto 0;
+
+    box-shadow: 0 0 18px rgba(255,100,45,0.55);
+}
+
+
+/* 5. BANNER PRINCIPAL */
+
+#banner {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 85% 45%,
+            rgba(255,100,45,0.27),
+            transparent 35%
+        ),
+        linear-gradient(
+            125deg,
+            #101F30 0%,
+            #172D43 55%,
+            #203F56 100%
+        );
+
+    color: var(--branco);
+    text-align: center;
+
+    padding: 155px 20px 145px;
+}
+
+#banner h2 {
+    max-width: 950px;
+
+    margin: 0 auto 25px;
+
+    font-size: clamp(36px, 5vw, 65px);
+
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.13;
+
+    text-transform: uppercase;
+}
+
+#banner p {
+    color: rgba(255,255,255,0.82);
+
+    font-size: 19px;
+
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+#contador {
+    display: inline-block;
+
+    color: var(--laranja);
+
+    font-size: 23px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 35px;
+}
+
+#banner a {
+    display: inline-block;
+
+    background-color: var(--laranja);
+    color: var(--branco);
+
+    text-decoration: none;
+
+    padding: 17px 42px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    box-shadow: var(--sombra-laranja);
+
+    transition: 0.3s;
+}
+
+#banner a:hover {
+    background-color: var(--branco);
+    color: var(--azul);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 30px rgba(255,100,45,0.35);
+}
+
+
+/* 6. DETALHES DO EVENTO */
+
+#detalhes-evento {
+    display: flex;
+    justify-content: center;
+
+    background-color: var(--branco);
+
+    padding: 45px 6%;
+
+    box-shadow: var(--sombra);
+}
+
+.detalhe {
+    flex: 1;
+
+    text-align: center;
+
+    padding: 20px;
+
+    border-right: 1px solid var(--borda);
+
+    transition: 0.3s;
+}
+
+.detalhe:hover {
+    background-color: #FFFAF7;
+}
+
+.detalhe:last-child {
+    border-right: none;
+}
+
+.detalhe span {
+    display: block;
+
+    color: var(--laranja);
+
+    font-size: 11px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 10px;
+}
+
+.detalhe h3 {
+    color: var(--azul);
+
+    font-size: 21px;
+    font-weight: 900;
+}
+
+
+/* 7. SLIDER DE IMAGENS */
+
+#slider {
+    text-align: center;
+    padding: 90px 20px 35px;
+}
+
+#slider h2 {
+    color: var(--azul);
+
+    font-size: 32px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 30px;
+}
+
+#galeria-slider {
+    background-color: var(--creme);
+    padding: 25px 20px 75px;
+}
+
+#imagem-slider {
+    display: block;
+
+    width: 100%;
+    max-width: 1050px;
+
+    height: 480px;
+
+    object-fit: cover;
+
+    margin: 0 auto;
+
+    border-radius: var(--raio);
+
+    box-shadow: var(--sombra-forte);
+}
+
+.controles-slider {
+    display: flex;
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 28px;
+}
+
+.controles-slider button {
+    padding: 14px 32px;
+
+    background-color: var(--azul);
+    color: var(--branco);
+
+    border: none;
+    border-radius: 8px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.controles-slider button:hover {
+    background-color: var(--laranja);
+
+    transform: translateY(-3px);
+
+    box-shadow: var(--sombra-laranja);
+}
+
+
+/* 8. SOBRE O EVENTO */
+
+#sobre {
+    text-align: center;
+
+    padding: 100px 20px;
+
+    background-color: var(--branco);
+}
+
+#sobre h2 {
+    color: var(--azul);
+
+    font-size: 33px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 25px;
+}
+
+#sobre p {
+    max-width: 760px;
+
+    margin: 0 auto;
+
+    color: var(--texto-suave);
+
+    font-size: 16px;
+    line-height: 2;
+}
+
+
+/* 9. RODAPÉ */
+
+footer {
+    background-color: var(--azul);
+
+    color: rgba(255,255,255,0.8);
+
+    text-align: center;
+
+    padding: 45px 20px;
+
+    font-size: 13px;
+    line-height: 1.9;
+
+    border-top: 4px solid var(--laranja);
+}
+
+footer p {
+    margin: 8px;
+}
+
+
+/* 10. PÁGINA DE INSCRIÇÕES */
+
+#formulario-inscricao {
+    max-width: 900px;
+
+    margin: 75px auto;
+
+    padding: 55px;
+
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(255,100,45,0.25),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            var(--azul),
+            var(--azul-claro)
+        );
+
+    border-radius: 20px;
+
+    box-shadow: var(--sombra-forte);
+
+    position: relative;
+    overflow: hidden;
+}
+
+#formulario-inscricao h2 {
+    color: var(--branco);
+
+    font-size: 37px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 15px;
+
+    text-align: center;
+}
+
+#formulario-inscricao p {
+    text-align: center;
+
+    color: rgba(255,255,255,0.85);
+
+    margin-bottom: 35px;
+}
+
+#form-inscricao {
+    display: flex;
+    flex-direction: column;
+
+    gap: 13px;
+
+    background-color: var(--branco);
+
+    padding: 38px;
+
+    border-radius: 14px;
+
+    box-shadow: var(--sombra);
+}
+
+#form-inscricao label {
+    color: var(--azul);
+
+    font-weight: 800;
+    font-size: 13px;
+
+    margin-top: 10px;
+}
+
+#form-inscricao input {
+    padding: 16px;
+
+    border: 1px solid #E3E5E8;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    width: 100%;
+
+    background-color: #FAFBFC;
+
+    transition: 0.3s;
+}
+
+#form-inscricao input:focus {
+    outline: none;
+
+    border-color: var(--laranja);
+
+    background-color: var(--branco);
+
+    box-shadow: 0 0 0 4px rgba(255,100,45,0.12);
+}
+
+#form-inscricao button {
+    margin-top: 22px;
+
+    padding: 18px;
+
+    background-color: var(--laranja);
+    color: var(--branco);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: var(--sombra-laranja);
+}
+
+#form-inscricao button:hover {
+    background-color: var(--azul);
+
+    transform: translateY(-3px);
+}
+
+#resultado-imc {
+    margin-top: 20px;
+
+    color: var(--azul);
+
+    font-weight: bold;
+}
+
+
+/* 11. PÁGINA A CIDADE */
+
+#apresentacao-cidade {
+    text-align: center;
+
+    padding: 100px 20px;
+
+    background:
+        radial-gradient(
+            circle at 90% 50%,
+            rgba(255,100,45,0.25),
+            transparent 38%
+        ),
+        linear-gradient(125deg, var(--azul), var(--azul-claro));
+
+    color: var(--branco);
+}
+
+#apresentacao-cidade h2 {
+    font-size: 40px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+}
+
+#apresentacao-cidade p {
+    max-width: 720px;
+
+    margin: 0 auto;
+
+    line-height: 1.9;
+    font-size: 16px;
+
+    color: rgba(255,255,255,0.85);
+}
+
+#pontos-turisticos {
+    padding: 90px 6%;
+
+    text-align: center;
+}
+
+#pontos-turisticos h2 {
+    color: var(--azul);
+
+    font-size: 32px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 45px;
+}
+
+#galeria-cidade {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 28px;
+}
+
+.foto-cidade {
+    width: calc(25% - 25px);
+    min-width: 220px;
+
+    background-color: var(--branco);
+
+    padding-bottom: 18px;
+
+    text-align: left;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: var(--sombra);
+
+    transition: 0.3s;
+}
+
+.foto-cidade:hover {
+    transform: translateY(-8px);
+
+    box-shadow: var(--sombra-forte);
+}
+
+.foto-cidade img {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    display: block;
+
+    cursor: pointer;
+
+    transition: 0.4s;
+}
+
+.foto-cidade img:hover {
+    transform: scale(1.04);
+}
+
+.foto-cidade h3 {
+    color: var(--azul);
+
+    font-size: 16px;
+    font-weight: 900;
+
+    padding: 18px 18px 0;
+}
+
+
+/* 12. IMAGEM AMPLIADA */
+
+#imagem-destaque {
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(10,20,32,0.96);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+#imagem-ampliada {
+    max-width: 85%;
+    max-height: 85%;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 40px rgba(255,100,45,0.35);
+}
+
+#fechar-imagem {
+    position: absolute;
+
+    top: 25px;
+    right: 35px;
+
+    background-color: var(--laranja);
+    color: var(--branco);
+
+    border: none;
+
+    padding: 12px 20px;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+#fechar-imagem:hover {
+    background-color: var(--branco);
+    color: var(--azul);
+}
+
+
+/* 13. PRÓXIMAS MARATONAS */
+
+#apresentacao-maratonas {
+    background:
+        radial-gradient(
+            circle at 90% 50%,
+            rgba(255,100,45,0.25),
+            transparent 38%
+        ),
+        linear-gradient(125deg, var(--azul), var(--azul-claro));
+
+    color: var(--branco);
+
+    text-align: center;
+
+    padding: 100px 20px;
+}
+
+#apresentacao-maratonas h2 {
+    font-size: 38px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+#apresentacao-maratonas p {
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    line-height: 1.9;
+
+    color: rgba(255,255,255,0.85);
+}
+
+#calendario-maratonas {
+    max-width: 950px;
+
+    margin: 0 auto;
+
+    padding: 90px 20px;
+}
+
+#calendario-maratonas h2 {
+    color: var(--azul);
+
+    text-align: center;
+
+    font-size: 30px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 45px;
+}
+
+.lista-maratonas {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.evento-maratonas {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 28px;
+
+    background-color: var(--branco);
+
+    border-left: 6px solid var(--laranja);
+
+    border-radius: 12px;
+
+    box-shadow: var(--sombra);
+
+    transition: 0.3s;
+}
+
+.evento-maratonas:hover {
+    transform: translateX(6px);
+
+    box-shadow: var(--sombra-forte);
+}
+
+.data-maratonas {
+    min-width: 130px;
+
+    color: var(--laranja);
+
+    font-size: 19px;
+    font-weight: 900;
+
+    text-align: center;
+}
+
+.evento-maratonas h3 {
+    color: var(--azul);
+
+    font-size: 20px;
+    font-weight: 900;
+
+    margin-bottom: 8px;
+}
+
+.evento-maratonas p {
+    color: var(--texto-suave);
+
+    font-size: 14px;
+
+    margin-top: 5px;
+}
+
+.evento-maratonas p:nth-of-type(1) {
+    color: var(--azul);
+    font-weight: 800;
+}
+
+.evento-maratonas p:nth-of-type(3) {
+    color: var(--laranja);
+    font-weight: 700;
+}
+
+
+/* 14. TERMO DE RESPONSABILIDADE */
+
+#apresentacao-termo {
+    background:
+        radial-gradient(
+            circle at 90% 50%,
+            rgba(255,100,45,0.25),
+            transparent 38%
+        ),
+        linear-gradient(125deg, var(--azul), var(--azul-claro));
+
+    color: var(--branco);
+
+    text-align: center;
+
+    padding: 100px 20px;
+
+    position: relative;
+    overflow: hidden;
+
+    box-shadow: var(--sombra);
+}
+
+#apresentacao-termo h2 {
+    font-size: 40px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+#apresentacao-termo p {
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    line-height: 1.9;
+    font-size: 16px;
+
+    color: rgba(255,255,255,0.85);
+}
+
+
+/* DOCUMENTO */
+
+#documento-termo {
+    max-width: 1050px;
+
+    margin: 65px auto;
+
+    padding: 38px;
+
+    text-align: center;
+
+    background-color: var(--branco);
+
+    border-radius: 16px;
+
+    border-top: 5px solid var(--laranja);
+
+    box-shadow: var(--sombra);
+}
+
+#documento-termo h2 {
+    color: var(--azul);
+
+    font-size: 28px;
+    font-weight: 900;
+
+    margin-bottom: 25px;
+}
+
+#documento-termo iframe {
+    width: 100%;
+    height: 620px;
+
+    border: 1px solid var(--borda);
+
+    border-radius: 10px;
+
+    background-color: var(--creme);
+}
+
+
+/* ACEITAÇÃO DO TERMO */
+
+#aceitacao-termo {
+    max-width: 820px;
+
+    margin: 0 auto 90px;
+
+    padding: 48px;
+
+    background-color: var(--branco);
+
+    text-align: center;
+
+    border: 1px solid var(--borda);
+
+    border-top: 5px solid var(--laranja);
+
+    border-radius: 16px;
+
+    box-shadow: var(--sombra);
+}
+
+#aceitacao-termo h2 {
+    color: var(--azul);
+
+    font-size: 28px;
+    font-weight: 900;
+
+    margin-bottom: 15px;
+}
+
+#aceitacao-termo p {
+    color: var(--texto-suave);
+
+    margin-bottom: 30px;
+
+    line-height: 1.8;
+}
+
+#form-termo {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+#form-termo label {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    line-height: 1.7;
+
+    text-align: left;
+
+    color: var(--azul);
+
+    font-weight: 600;
+
+    max-width: 650px;
+}
+
+#form-termo input {
+    accent-color: var(--laranja);
+
+    width: 19px;
+    height: 19px;
+
+    flex-shrink: 0;
+
+    margin-top: 4px;
+}
+
+#form-termo button {
+    padding: 17px 38px;
+
+    background-color: var(--laranja);
+    color: var(--branco);
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-weight: 900;
+
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: var(--sombra-laranja);
+}
+
+#form-termo button:hover {
+    background-color: var(--azul);
+
+    transform: translateY(-3px);
+}
+
+#resultado-termo {
+    margin-top: 20px;
+
+    color: var(--azul);
+
+    font-weight: bold;
+}
+
+
+/* 15. PERGUNTAS FREQUENTES */
+
+#apresentacao-faq {
+    background:
+        radial-gradient(
+            circle at 90% 50%,
+            rgba(255,100,45,0.25),
+            transparent 38%
+        ),
+        linear-gradient(125deg, var(--azul), var(--azul-claro));
+
+    color: var(--branco);
+
+    text-align: center;
+
+    padding: 100px 20px;
+}
+
+#apresentacao-faq h2 {
+    font-size: 38px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+#apresentacao-faq p {
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    line-height: 1.9;
+
+    color: rgba(255,255,255,0.85);
+}
+
+#perguntas-frequentes {
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 90px 20px;
+}
+
+#perguntas-frequentes h2 {
+    color: var(--azul);
+
+    text-align: center;
+
+    font-size: 29px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 45px;
+}
+
+.pergunta {
+    padding: 28px;
+
+    margin-bottom: 20px;
+
+    background-color: var(--branco);
+
+    border-left: 5px solid var(--laranja);
+
+    border-radius: 10px;
+
+    box-shadow: var(--sombra);
+
+    transition: 0.3s;
+}
+
+.pergunta:hover {
+    transform: translateX(5px);
+
+    box-shadow: var(--sombra-forte);
+}
+
+.pergunta h3 {
+    font-size: 17px;
+    font-weight: 900;
+
+    margin-bottom: 12px;
+
+    color: var(--azul);
+}
+
+.pergunta p {
+    color: var(--texto-suave);
+
+    line-height: 1.8;
+
+    font-size: 15px;
+}
+
+
+/* 16. ANIMAÇÕES E ACABAMENTOS */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--laranja);
+    outline-offset: 3px;
+}
+
+::selection {
+    background-color: var(--laranja);
+    color: var(--branco);
+}
+
+
+/* 17. TABLETS */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 17px;
+    }
+
+    .foto-cidade {
+        width: calc(50% - 15px);
+    }
+
+    #banner {
+        padding: 120px 20px;
+    }
+
+    #formulario-inscricao {
+        margin-left: 25px;
+        margin-right: 25px;
+    }
+
+}
+
+
+/* 18. CELULARES */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 22px 15px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    #banner {
+        padding: 95px 20px;
+    }
+
+    #banner h2 {
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+
+    #banner p {
+        font-size: 16px;
+    }
+
+    #contador {
+        font-size: 17px;
+    }
+
+    #banner a {
+        padding: 15px 27px;
+        font-size: 12px;
+    }
+
+    #detalhes-evento {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .detalhe {
+        border-right: none;
+        border-bottom: 1px solid var(--borda);
+    }
+
+    .detalhe:last-child {
+        border-bottom: none;
+    }
+
+    #slider {
+        padding-top: 65px;
+    }
+
+    #slider h2 {
+        font-size: 25px;
+    }
+
+    #imagem-slider {
+        height: 280px;
+        border-radius: 10px;
+    }
+
+    #sobre {
+        padding: 70px 20px;
+    }
+
+    #sobre h2 {
+        font-size: 26px;
+    }
+
+    .foto-cidade {
+        width: 100%;
+    }
+
+    .evento-maratonas {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .data-maratonas {
+        text-align: left;
+    }
+
+    #formulario-inscricao {
+        padding: 30px 18px;
+        margin: 35px 15px;
+    }
+
+    #formulario-inscricao h2 {
+        font-size: 27px;
+    }
+
+    #form-inscricao {
+        padding: 22px;
+    }
+
+    #apresentacao-cidade h2,
+    #apresentacao-maratonas h2,
+    #apresentacao-faq h2 {
+        font-size: 28px;
+    }
+
+    #apresentacao-cidade,
+    #apresentacao-maratonas,
+    #apresentacao-faq {
+        padding: 75px 20px;
+    }
+
+    #apresentacao-termo {
+        padding: 75px 20px;
+    }
+
+    #apresentacao-termo h2 {
+        font-size: 28px;
+    }
+
+    #documento-termo {
+        margin: 35px 15px;
+        padding: 20px;
+    }
+
+    #documento-termo iframe {
+        height: 450px;
+    }
+
+    #aceitacao-termo {
+        margin: 0 15px 50px;
+        padding: 25px;
+    }
+
+    #perguntas-frequentes {
+        padding: 55px 15px;
+    }
+
+    .pergunta {
+        padding: 21px;
+    }
+
+    .controles-slider button {
+        padding: 12px 20px;
+    }
+
+}
